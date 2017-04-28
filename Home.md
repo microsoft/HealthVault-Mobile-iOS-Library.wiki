@@ -1,4 +1,3 @@
 Welcome to the HealthVault-Mobile-iOS-Library wiki!
 
-Do also check out the new [HVMobile_VNext](https://github.com/microsoft-hsg/HVMobile_VNext/wiki) library. HVMobile_VNext is used by the HealthVault for iPhone app. 
-
+Check out the new [healthvault-ios-sdk](https://github.com/Microsoft/healthvault-ios-sdk) library.
